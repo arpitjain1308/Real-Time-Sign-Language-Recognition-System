@@ -1,25 +1,23 @@
-📦 Real-Time Sign Language Recognition using Predictive Analytics
+# 📦 Real-Time Sign Language Recognition using Predictive Analytics
 
 This project implements a real-time multi-model sign language recognition system using hand landmark data. The goal is to compare different supervised machine learning models on the same dataset and evaluate their predictive performance both offline and in real time.
 
 Unlike traditional student projects which stop at dataset → model → accuracy, this system goes further by running four models simultaneously in real-time, allowing direct comparison of predictions and confidence on the same live input.
 
-🧠 Project Objective
+## 🧠 Project Objective
 
 Build a predictive analytics system that recognizes static sign language gestures (A–Z) using hand landmark data and compares multiple machine learning models for performance evaluation and real-time deployment.
 
-🎯 Key Features
+## 🎯 Key Features
 
-✔ Predictive analytics on structured landmark features
-✔ Real-time webcam-based sign recognition
-✔ Four models running simultaneously
-✔ Live accuracy & confidence comparison
-✔ Zero deep learning requirement for inference
+✔ Predictive analytics on structured landmark features<br>
+✔ Real-time webcam-based sign recognition<br>
+✔ Four models running simultaneously<br>
+✔ Live accuracy & confidence comparison<br>
+✔ Zero deep learning requirement for inference<br>
 ✔ Suitable for academic & research demonstrations
 
-🧩 Models Used
-
-Three models from syllabus:
+## 🧩 Models Used
 
 Logistic Regression
 
@@ -27,11 +25,9 @@ K-Nearest Neighbors (KNN)
 
 Support Vector Machine (SVM) ← Best performer
 
-One external model for performance benchmarking:
-
 Random Forest
 
-📊 Dataset
+## 📊 Dataset
 
 Dataset stores MediaPipe hand landmarks:
 
@@ -54,7 +50,7 @@ Dataset shape after preprocessing:
 
 N samples × 127 features
 
-🛠 System Workflow
+## 🛠 System Workflow
 
 Real-time pipeline:
 
@@ -68,12 +64,11 @@ Live display
 
 Each of the 4 models receives the same feature vector for fair comparison.
 
-🏁 Installation
+## 🏁 Installation
 git clone <your_repo_url>
 cd <project_folder>
-pip install -r requirements.txt
 
-🚀 Training the Models
+## 🚀 Training the Models
 
 Train models individually:
 
@@ -89,11 +84,11 @@ svm_model.joblib
 svm_scaler.joblib
 ...
 
-🎥 Real-Time Multi-Model Demo
+## 🎥 Real-Time Multi-Model Demo
 
 Run all 4 models live:
 
-python realtime_four_models.py
+python combine.py
 
 
 You will see a 2×2 grid:
@@ -113,7 +108,7 @@ Each panel shows:
 ✔ Top confidence (if supported)
 ✔ Hand landmarks overlay
 
-📈 Results
+## 📈 Results
 
 Performance based on test split:
 
@@ -122,7 +117,8 @@ SVM (RBF)	~99%	Best performer
 KNN	~96–98%	Instance-based
 Logistic Regression	~95%	Baseline linear
 Random Forest	~97–99%	Ensemble approach
-🎯 Why It’s Unique
+
+## 🎯 Why It’s Unique
 
 This project demonstrates:
 
@@ -136,7 +132,7 @@ Deployment mindset instead of notebook-only ML
 
 This is the difference between research and application.
 
-📚 Viva-Friendly Explanations
+## 📚 Explanations
 
 Task Type: Multi-class classification
 
@@ -150,7 +146,7 @@ Scaling: Required for SVM & KNN
 
 Why Landmarks: Lower dimensional, structured, real-time friendly
 
-🧩 Tech Stack
+## 🧩 Tech Stack
 
 Python
 
@@ -164,7 +160,7 @@ NumPy / pandas
 
 joblib
 
-🚀 Future Scope
+## 🚀 Future Scope
 
 Add dynamic gesture recognition (words)
 
@@ -174,14 +170,6 @@ Web/mobile deployment
 
 Sign sentence formation with NLP
 
-🏷 License
+## 🙋‍♂️ Author
 
-MIT License (optional)
-
-🙋‍♂️ Author
-
-Arpit Jain
-
-If publishing publicly, add:
-
-Open for collaboration & research discussions in ML/CV.
+### Arpit Jain
