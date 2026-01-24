@@ -90,17 +90,7 @@ Run all 4 models live:
 
 python combine.py
 
-
-You will see a 2×2 grid:
-
-┌─────────────┬─────────────┐
-│    SVM      │    KNN      │
-│ Prediction: │ Prediction: │
-└─────────────┴─────────────┘
-┌─────────────┬─────────────┐
-│ LogisticReg │ RandomForest│
-└─────────────┴─────────────┘
-
+You will see a 2×2 grid.
 
 Each panel shows:
 
