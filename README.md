@@ -3,6 +3,9 @@
 This project implements a real-time multi-model sign language recognition system using hand landmark data. The goal is to compare different supervised machine learning models on the same dataset and evaluate their predictive performance both offline and in real time.
 
 Unlike traditional student projects which stop at dataset → model → accuracy, this system goes further by running four models simultaneously in real-time, allowing direct comparison of predictions and confidence on the same live input.
+<br>
+Linkedin Link: https://www.linkedin.com/posts/arpitjain1308_machinelearning-predictiveanalytics-computervision-activity-7407001722646220800-jt07?utm_source=share&utm_medium=member_desktop&rcm=ACoAADxAVbEBOXxd7ay8sq5HJpjKTAF-ifONqz4
+<br>
 
 ## 🧠 Project Objective
 
